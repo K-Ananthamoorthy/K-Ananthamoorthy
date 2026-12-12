@@ -13,8 +13,8 @@ the model handles language, and code makes the decisions that must be right.
 
 ---
 
-### Now
-Building agentic systems, and getting small models to do useful work fully offline.
+### Building AI for the enterprise
+I design and build AI systems that enterprises put to work: grounded in their own data, checked before it reaches a user, and built to be trusted.
 
 ### Shipped
 **[mySutra.ai](https://mysutra.ai)** · As founding engineer at SutraAI Solutions, I built the AI, the backend and the mobile app: photograph a meal, get insight from it. Live on Google Play.
