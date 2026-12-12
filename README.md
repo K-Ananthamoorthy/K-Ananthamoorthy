@@ -4,8 +4,8 @@
 
 **AI Engineer · LLM systems, RAG and agents**
 
-I build AI that stays inside its limits:<br>
-the model handles language, and code makes the decisions that must be right.
+I design, build and ship AI applications, from retrieval and agent pipelines<br>
+to the backends and mobile apps that put them in users' hands.
 
 [Portfolio](https://ananthamoorthi.dev) · [LinkedIn](https://www.linkedin.com/in/ananthamoorthi/) · [Email](mailto:ananthamoorthi04@gmail.com)
 
@@ -14,10 +14,18 @@ the model handles language, and code makes the decisions that must be right.
 ---
 
 ### Building AI for the enterprise
-I design and build AI systems that enterprises put to work: grounded in their own data, checked before it reaches a user, and built to be trusted.
+I currently build AI systems for enterprise teams:
 
-### Shipped
-**[mySutra.ai](https://mysutra.ai)** · As founding engineer at SutraAI Solutions, I built the AI, the backend and the mobile app: photograph a meal, get insight from it. Live on Google Play.
+- **Agents and workflows** that carry out multi-step tasks with LangGraph
+- **Retrieval (RAG)** that answers from a company's own data
+- **Evaluation and guardrails** that check output before users see it
+
+### Shipped to production
+**[mySutra.ai](https://mysutra.ai)** · AI health app, live on Google Play<br>
+As founding engineer at SutraAI Solutions, I took it from first prototype to launch:
+
+- **AI:** meal recognition from a photo, insights and a coach, with limits on what it may say
+- **Product:** the backend and the mobile app
 
 ### Projects
 | Project | What it does | Built with |
